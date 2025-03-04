@@ -21,7 +21,7 @@ Objectives
 - To build a scalable and cost-effective solution.
 
  Technology Stack
-- Blockchain Platform: Hyperledger Fabric
+- Blockchain Platform: Ethereum
 - Frontend: React Native
 - Backend: Node.js + Express.js
 - Database: MongoDB
